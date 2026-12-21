@@ -11,8 +11,10 @@ var cat = "MEOW"
 var dog string = "WOOF"
 const crow = "kakk"
 const eagle string = "CHI"
+var undeclared string
 
 func Demo() {
+	undeclared = "now declared"
 	rat := "jerry"
 	fmt.Print(cat)
 	fmt.Print(dog)
