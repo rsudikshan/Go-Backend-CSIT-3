@@ -1,4 +1,2 @@
 Refer to the syllabus here:
-
-https://docs.google.com/document/d/1IimcjNLClTPgueJmp6r6PBkO2MONVGc0EGq\_4dCw8xY/edit?tab=t.0
-
+https://docs.google.com/document/d/1IimcjNLClTPgueJmp6r6PBkO2MONVGc0EGq_4dCw8xY/edit?tab=t.0
